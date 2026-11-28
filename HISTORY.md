@@ -1,5 +1,5 @@
-unreleased
-==========
+1.17.4 / 2026-11-29
+===================
 
   * deps: cookie@^0.7.2
     - Fix GHSA-pxg6-pf52-xh8x

@@ -1,5 +1,5 @@
-unreleased
-==========
+1.19.1 / 2026-11-29
+===================
 
   * Merge upstream express-session 1.19.0 and unreleased fixes
   * Enforce RFC 6265 section 5.1.4 path matching for the session cookie path

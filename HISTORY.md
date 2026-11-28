@@ -1,3 +1,11 @@
+unreleased
+==========
+
+  * deps: cookie@^0.7.2
+    - Fix GHSA-pxg6-pf52-xh8x
+  * deps: on-headers@~1.1.0
+    - Fix GHSA-76c9-3jph-rj3q
+
 1.17.3 / 2022-05-11
 ===================
 
